@@ -5,13 +5,13 @@
   "dir": "rtl",
   "display": "standalone",
   "orientation": "portrait",
-  "start_url": "C:/Program Files/Git/zak-demo/",
-  "scope": "C:/Program Files/Git/zak-demo/",
+  "start_url": "/zak-demo/",
+  "scope": "/zak-demo/",
   "background_color": "#F6F7F2",
   "theme_color": "#F6F7F2",
   "icons": [
     {
-      "src": "C:/Program Files/Git/zak-demo/icon.png",
+      "src": "/zak-demo/icon.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
