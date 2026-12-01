@@ -1,0 +1,20 @@
+{
+  "name": "ZAK",
+  "short_name": "ZAK",
+  "lang": "ar",
+  "dir": "rtl",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/zak-demo/",
+  "scope": "/zak-demo/",
+  "background_color": "#F6F7F2",
+  "theme_color": "#F6F7F2",
+  "icons": [
+    {
+      "src": "/zak-demo/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
